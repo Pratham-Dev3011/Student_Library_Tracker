@@ -1,0 +1,4 @@
+101|Neha|Maths,Science
+102|Anil|English,Physics
+104|Ria|Maths
+105|Sara|History,Science
