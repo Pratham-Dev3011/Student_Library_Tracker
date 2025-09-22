@@ -4,6 +4,7 @@ import java.nio.file.*;
 import java.util.*;
 import java.util.stream.Collectors;
 
+import static org.example.addStudent.sampleStudents;
 import static org.example.fileReadWrite.*;
 import static org.example.functions.*;
 
@@ -64,7 +65,7 @@ public class Main {
         }
         System.out.println("Welcome to student Library Tracker");
         while(true){
-        System.out.println("Enter your choice\n1.Print All Student with their borrowedBookCount\n2.Print all students whose name stars with R.\n3.Sample search\n");
+        System.out.println("Enter your choice\n1.Print All Student with their borrowedBookCount\n2.Print all students whose name stars with R.\n3.Sample search\n4.Add Student");
         int choice =sc.nextInt();
         if (choice>4||choice<0){
             break;
